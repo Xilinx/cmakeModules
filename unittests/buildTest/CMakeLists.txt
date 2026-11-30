@@ -30,9 +30,6 @@
 #
 ###############################################################################
 
-#     Author: Kristof Denolf <kristof@xilinx.com>
-#     Date:   2022/09/30
-
 # cmake needs this line
 cmake_minimum_required(VERSION 3.1)
 
