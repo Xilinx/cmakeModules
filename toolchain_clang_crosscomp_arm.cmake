@@ -30,10 +30,6 @@
 #
 ###############################################################################
 
-#     Author: Kristof Denolf <kristof.denolf@amd.com>
-#             Stephen Neuendorffer <stephen.neuendorffer@amd.com>
-#     Date:   2018/9/23
-
 # cmake -DCMAKE_TOOLCHAIN_FILE=toolchain_clang_crosscomp_arm.cmake ..
 #  -DArch="arm32 or arm64"
 #  -DSysroot="absolute path to the sysroot folder"

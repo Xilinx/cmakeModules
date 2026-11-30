@@ -30,9 +30,6 @@
 #
 ###############################################################################
 
-#     Author: Kristof Denolf <kristof@xilinx.com>
-#     Date:   2017/12/05
-
 cmake_minimum_required(VERSION 3.10)
 
 function(capFirstLetter smallName capName)

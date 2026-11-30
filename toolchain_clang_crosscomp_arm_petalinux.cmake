@@ -30,10 +30,6 @@
 #
 ###############################################################################
 
-#     Author: Jack Lo <jack.lo@amd.com>
-#             Kristof Denolf <kristof.denolf@amd.com>
-#     Date:   2022/10/04
-
 # cmake -DCMAKE_TOOLCHAIN_FILE=toolchain_clang_crosscomp_arm_petalinux.cmake ..
 #  -DArch="arm32 or arm64"
 #  -DSysroot="absolute path to the sysroot folder"
